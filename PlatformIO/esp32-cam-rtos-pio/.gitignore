@@ -4,3 +4,5 @@
 .vscode/launch.json
 .vscode/ipch
 /include/viewer_wifi_local.h
+/include/camera_ap_local.h
+/compile_commands.json

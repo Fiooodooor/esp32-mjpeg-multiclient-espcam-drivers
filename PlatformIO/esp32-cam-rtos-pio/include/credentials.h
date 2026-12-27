@@ -1,4 +1,8 @@
 #pragma once
 
 #define AP_SSID "configurator"
-#define AP_PWD  "REDACTED_ba3a6d6b55889f918a2ec879f5e8740b"
+#ifndef AP_PWD
+#include "camera_ap_local.h"
+#endif
+static_assert(sizeof(AP_PWD) >= 9 && sizeof(AP_PWD) <= 64,
+              "Camera AP password must contain 8 to 63 bytes");
