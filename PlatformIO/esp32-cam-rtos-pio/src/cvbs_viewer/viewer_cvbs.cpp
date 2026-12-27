@@ -19,12 +19,7 @@
 #include "cvbs_viewer/viewer_cvbs_config.h"
 
 // ---- Build-time defaults (override via -D flags) ----
-#ifndef VIEWER_WIFI_SSID
-#define VIEWER_WIFI_SSID  "YOUR_WIFI_SSID"
-#endif
-#ifndef VIEWER_WIFI_PASS
-#define VIEWER_WIFI_PASS  "REDACTED_ba3a6d6b55889f918a2ec879f5e8740b"
-#endif
+#include "viewer_wifi_config.h"
 #ifndef VIEWER_STREAM_HOST
 #define VIEWER_STREAM_HOST "192.168.50.86"
 #endif
